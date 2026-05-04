@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1071897752875",
+    "project_id": "lab5-noorziatulain",
+    "storage_bucket": "lab5-noorziatulain.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1071897752875:android:cbda91c7e3e9bd9f90816e",
+        "android_client_info": {
+          "package_name": "com.example.lab5_noorziatulain"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvkYnn7L7zg0P0noFbj7q3ao1N5hlggQE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
